@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KampusFit Club</title>
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="Lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- fixed on the left, links to each section -->
+    <nav class="sidenav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- shifted right so the side nav does not cover it -->
+    <main class="main">
+
+        <!--  full-width image with semi-transparent text overlay -->
+        <div class="banner" id="home">
+            <img src="banner.jpg" alt="Students exercising at the KampusFit gym">
+            <div class="banner-text">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Together, Fitter Every Day</p>
+            </div>
+        </div>
+
+        <!-- About section -->
+        <section id="about">
+            <h2>About Us</h2>
+            <p>KampusFit is a student fitness club at Universiti Malaysia Terengganu. We run weekly
+               sessions in strength training, running, futsal and yoga for all fitness levels.
+               Beginners are always welcome.</p>
+            <p>Members get free coaching, a training plan and access to club events such as the
+               annual UMT Fun Run.</p>
+        </section>
+
+        <!-- Coach section -->
+        <section id="coach">
+            <h2>Meet the Coach</h2>
+            <div class="card">
+                <img src="coach.jpg" alt="Coach Aiman Hakim">
+                <h3>Buffy Ducky</h3>
+                <p class="title">Head Coach, Certified Personal Trainer</p>
+                <p>Eight years of coaching experience in strength and endurance training. Aiman helps
+                   students build healthy habits that last beyond university.</p>
+                <!-- Social media links -->
+                <div class="social">
+                    <a href="https://www.facebook.com">Facebook</a>
+                    <a href="https://www.instagram.com">Instagram</a>
+                    <a href="https://www.tiktok.com">TikTok</a>
+                </div>
+                <a class="contact-btn" href="mailto:kampusfit@umt.edu.my">Contact</a>
+            </div>
+        </section>
+
+        <!-- Join section -->
+        <section id="join" class="join-section">
+            <div class="form-box">
+                <h2>Join KampusFit</h2>
+
+                <!-- Progress bar-->
+                <div class="progress-container">
+                    <div class="progress-bar" id="bar"></div>
+                </div>
+                <p id="percent">0%</p>
+                <p id="message"></p>
+
+                <!-- Sign-up form -->
+                <form id="joinForm">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">-- Choose an activity --</option>
+                        <option value="strength">Strength Training</option>
+                        <option value="running">Running</option>
+                        <option value="futsal">Futsal</option>
+                        <option value="yoga">Yoga</option>
+                    </select>
+
+                    <button type="submit">Sign Up</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="Lab7_ExerB.js"></script>
+</body>
+</html>
